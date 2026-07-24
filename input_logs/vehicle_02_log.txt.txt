@@ -1,0 +1,7 @@
+[2026-07-23T20:30:01] VEHICLE_01: SYSTEM_INIT: All systems nominal.
+[2026-07-23T20:30:05] VEHICLE_01: LIDAR: Scanning active. 250 points/sec.
+[2026-07-23T20:30:10] VEHICLE_01: GPS: Lat 35.6268, Lon -120.6543, Alt 220m.
+[2026-07-23T20:31:15] VEHICLE_01: BATTERY: Charge at 88%. Temp 34C.
+[2026-07-23T20:32:22] VEHICLE_01: CRITICAL_ERROR: Actuator jamming detected on front-left steering column.
+[2026-07-23T20:32:25] VEHICLE_01: SYSTEM_STATUS: Entering safe-mode recovery.
+[2026-07-23T20:33:00] VEHICLE_01: GPS: Lat 35.6269, Lon -120.6542, Alt 220m.

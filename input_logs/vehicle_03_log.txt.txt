@@ -1,0 +1,5 @@
+[2026-07-23T20:40:00] VEHICLE_03: SYSTEM_INIT: Active.
+[2026-07-23T20:40:15] VEHICLE_03: TELEMETRY: Speed 12mph, Heading S.
+[2026-07-23T20:40:30] VEHICLE_03: PAYLOAD: Data stream interrupted.
+[2026-07-23T20:40:45] VEHICLE_03: CRITICAL_ERROR: Braking pressure dropping below threshold!
+[2026-07-23T20:41:00] VEHICLE_03: SYSTEM_STATUS: Emergency stop deployed.
